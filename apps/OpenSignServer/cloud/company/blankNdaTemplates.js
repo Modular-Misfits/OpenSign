@@ -5,9 +5,9 @@ import path from 'node:path';
 import pg from 'pg';
 
 const catalog = [
-  ['mm', 'Modular Misfits', 'ModularMisfits_Mutual_NDA_Template.docx', '8e6d2a7b7fde7dcd88619e55e5f5f7c19a12c4bd7e5ccfdd6f27554215890510'],
-  ['cycrypt', 'CyCrypt', 'CyCrypt_Mutual_NDA_Template.docx', 'a4c29e86575229402b48eb276e0282f5d89c9e1ce15901f537232ae6c7af09ba'],
-  ['xpress', 'Xpress Group', 'XpressGroup_Mutual_NDA_Template.docx', 'ff557feac0d28e680367bf4533dcb3e39cc14b1a1d1e31feaacc7cc58ccff8c0'],
+  ['mm', 'Modular Misfits', 'ModularMisfits_Mutual_NDA_Template.docx', 'bc990d9c13ec5e2f0368bed6c6e4d3d5a5e710792e3a23594c9cbac196ed936d'],
+  ['cycrypt', 'CyCrypt', 'CyCrypt_Mutual_NDA_Template.docx', '38218e1bcf6033329ec9bf232e21f559d96812b406bac6918695f0ffd654e5ce'],
+  ['xpress', 'Xpress Group', 'XpressGroup_Mutual_NDA_Template.docx', '54115d2b4c82bb52fab31a955bafdc298f9c772816f0a2cda92fc4b6c29b7c61'],
 ];
 let pool;
 async function activeMember(actor, org) {

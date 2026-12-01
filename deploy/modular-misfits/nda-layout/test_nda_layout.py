@@ -22,6 +22,9 @@ class LayoutTests(unittest.TestCase):
         for template in templates:
             with self.subTest(template=template.name):
                 form=extract_form(template,"September 13, 2026",company,address)
+                clause3=next(p for p in form.paragraphs if p.startswith("3. "))
+                self.assertEqual(clause3.count("before making such disclosure, the Recipient must notify the Disclosing Party,"),1)
+                self.assertNotIn("notifies the Recipient",clause3)
                 out,areas=make_pdf(form,company,signers)
                 doc=pdf.open(stream=out,filetype="pdf")
                 self.assertFalse(doc.get_sigflags()>0)

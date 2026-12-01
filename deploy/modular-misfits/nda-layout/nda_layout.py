@@ -13,9 +13,9 @@ from pathlib import Path
 import pymupdf as pdf
 
 BLANK = {
-    "39834e3b40df3511c150d3d4555296c97148cc9dea3d9a575001de9f1ca10e24": "mm",
-    "85a0d325018c595ef33d0ec071e636c0a1c303032d817a1ebed1490820328556": "cycrypt",
-    "e2b1e362ac098f5257829932fb4c6803c7f10814b0c29409500e263b560d5e7e": "xpress",
+    "47d890bad1454c8f33ef1fba7775a122e384fe6594c3d19c1f04481d4381781c": "mm",
+    "1c903b1264231e00faf9f72d423eba8e23d737efe9870013a41efe78d5c80387": "cycrypt",
+    "8590e47cc6e1f77d0da695638f6c8d74f4d6d30e697ddfd4717e1b82a00dde9e": "xpress",
 }
 SERIF, BOLD, SANS, LABEL = [pdf.Font(n) for n in ("Times-Roman","Times-Bold","Helvetica","Helvetica-Bold")]
 W,H,L,R,BOTTOM = 612,792,54,558,723
